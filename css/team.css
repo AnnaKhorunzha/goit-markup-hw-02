@@ -1,5 +1,12 @@
-.team {
+#team {
     background: #f4f4fd;
+}
+
+.team-title {
+    font-size: 36px;
+    line-height: 1.11;
+    text-align: center;
+    color: #2e2f42;
 }
 
 .team-member {
@@ -7,6 +14,10 @@
 }
 
 .team-member-title {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.2;
+    color: #2e2f42;
     text-align: center;
 }
 
